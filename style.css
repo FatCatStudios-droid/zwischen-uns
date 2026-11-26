@@ -92,8 +92,7 @@ h3 { font-size: clamp(21px, 1.8vw, 25px); }
 
 /* ---------- projects ---------- */
 .project { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
-.project-image { aspect-ratio: 4 / 5; overflow: hidden; background: var(--bg-2); }
-.project-image img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
+.project-image img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1); background: var(--bg-2); }
 .meta { font-size: 13px; color: var(--ink-2); margin-bottom: 14px; }
 .project-text h3 { font-size: clamp(28px, 2.8vw, 38px); margin-bottom: 20px; }
 .project-text > p { color: var(--ink-2); }
@@ -107,7 +106,9 @@ h3 { font-size: clamp(21px, 1.8vw, 25px); }
 
 /* ---------- people ---------- */
 .people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
-.person .ph { aspect-ratio: 3 / 4; overflow: hidden; background: var(--bg-2); margin-bottom: 18px; }
+.person .ph { aspect-ratio: 3 / 4; overflow: hidden; background: var(--bg-2); }
+.credit { margin: 7px 0 0; font-size: 11px; letter-spacing: .02em; color: #9a958c; text-align: right; }
+.person .credit { margin-bottom: 14px; }
 .person img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
 .person .role { display: block; font-size: 13px; color: var(--ink-2); }
 .person .name { display: block; font-size: 21px; font-weight: 500; font-stretch: 85%; }
